@@ -1,4 +1,4 @@
-# 🎵 GaanaSuno | गाने सुनो
+# 🎵 Gaana Suno
 ### Distinctive, Modern Multilingual Music Companion & Discovery App for Web, Android & iOS
 
 [![Vite](https://img.shields.io/badge/Vite-6.2-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
