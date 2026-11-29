@@ -233,4 +233,4 @@ GaanaSuno strictly adheres to intellectual property and music streaming complian
 - **Repository:** [https://github.com/ggthedeveloper/gaanaSuno](https://github.com/ggthedeveloper/gaanaSuno)
 
 ---
-*सुरों का सफर, आपके साथ — GaanaSuno* 🎶
+*GaanaSuno* 🎶
