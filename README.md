@@ -229,7 +229,7 @@ GaanaSuno strictly adheres to intellectual property and music streaming complian
 
 ## 👤 Author & Genuine Work
 - **Developer:** Gaurav Gautam ([@ggthedeveloper](https://github.com/ggthedeveloper))
-- **Email
+
 - **Repository:** [https://github.com/ggthedeveloper/gaanaSuno](https://github.com/ggthedeveloper/gaanaSuno)
 
 ---
